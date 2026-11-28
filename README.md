@@ -58,9 +58,12 @@
 
 <hr>
 
-## ✨ Side Projects
+## ✨ Products & Ventures
 
 <div align="center">
+  <a href="https://shortlist.here" target="_blank">
+    <img src="https://img.shields.io/badge/Shortlist-Visit%20Product-7C3AED?style=for-the-badge" alt="Visit Shortlist" />
+  </a>
   <a href="https://shealthy.io" target="_blank">
     <img src="https://img.shields.io/badge/Shealthy-Visit%20Project-22C55E?style=for-the-badge" alt="Visit Shealthy" />
   </a>
@@ -68,6 +71,15 @@
     <img src="https://img.shields.io/badge/Network%2B%2B-View%20Project-2563EB?style=for-the-badge" alt="View Network++" />
   </a>
 </div>
+
+### [Shortlist](https://shortlist.here)
+
+An evidence-backed recruiting workspace for agencies that turns client briefs into structured hiring decisions while keeping recruiters in control.
+
+- Manage clients, positions, candidates, and reports in one accountable workspace
+- Review candidates against recruiter-confirmed, weighted job criteria
+- Link positive findings to exact CV evidence and clearly mark what is not established
+- Run structured interviews and track each candidate from review through final placement
 
 ### [Appzilla](https://appzilla.dev)
 
@@ -100,7 +112,7 @@ A privacy-first Chrome DevTools network panel that helps developers debug API-he
 
 ## 🚀 GitHub Projects
 
-Selected public repository from current side project work.
+Selected public repository from current product work.
 
 <div align="center">
   <a href="https://github.com/danailvidev/network-plus-plus">
@@ -125,5 +137,5 @@ Selected public repository from current side project work.
 ## 📈 Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=danailvidev&theme=github-compact&hide_border=true&radius=10" alt="Danail Videv's GitHub activity graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=danailvidev&theme=github-compact&hide_border=true&radius=10" alt="Danail Videv's GitHub activity graph" />
 </div>
