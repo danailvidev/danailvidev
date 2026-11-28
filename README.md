@@ -74,9 +74,9 @@
 
 ### [Shortlist](https://shortlist.here)
 
-An evidence-backed recruiting workspace for agencies that turns client briefs into structured hiring decisions while keeping recruiters in control.
+An evidence-backed ATS and recruiting CRM for agencies that manages client relationships, hiring pipelines, and structured candidate decisions in one workspace.
 
-- Manage clients, positions, candidates, and reports in one accountable workspace
+- Manage clients, positions, candidates, pipelines, and reports in one accountable workspace
 - Review candidates against recruiter-confirmed, weighted job criteria
 - Link positive findings to exact CV evidence and clearly mark what is not established
 - Run structured interviews and track each candidate from review through final placement
