@@ -64,6 +64,9 @@
   <a href="https://shortlist.here" target="_blank">
     <img src="https://img.shields.io/badge/Shortlist-Visit%20Product-7C3AED?style=for-the-badge" alt="Visit Shortlist" />
   </a>
+  <a href="https://github.com/danailvidev/talos" target="_blank">
+    <img src="https://img.shields.io/badge/Talos-View%20Source-111827?style=for-the-badge&logo=github&logoColor=white" alt="View Talos source" />
+  </a>
   <a href="https://shealthy.io" target="_blank">
     <img src="https://img.shields.io/badge/Shealthy-Visit%20Project-22C55E?style=for-the-badge" alt="Visit Shealthy" />
   </a>
@@ -80,6 +83,15 @@ An evidence-backed ATS and recruiting CRM for agencies that manages client relat
 - Review candidates against recruiter-confirmed, weighted job criteria
 - Link positive findings to exact CV evidence and clearly mark what is not established
 - Run structured interviews and track each candidate from review through final placement
+
+### [Talos](https://github.com/danailvidev/talos)
+
+An open-source, self-hosted software delivery workspace that brings tickets, code reviews, releases, production signals, and coding-agent automation together while keeping people in control of what ships.
+
+- Work across GitLab, Jira, Azure DevOps, Slack, Datadog, and LogRocket from one place
+- Ask for implementation plans or fixes directly from tickets using isolated coding agents
+- Follow changes through review and release, with live Kubernetes rollout verification
+- Keep test results and production errors connected to the work that produced them
 
 ### [Appzilla](https://appzilla.dev)
 
