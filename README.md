@@ -14,6 +14,11 @@ Most of my work is in TypeScript. For a change of pace, I built a desktop tool i
 | **[Appzilla](https://appzilla.dev)** | Track subscriptions, reviews and keyword rankings across the App Store and Google Play. See how your app ranks against competitors. |
 | **[Shealthy](https://shealthy.io)** | Scan grocery receipts, compare prices across stores and get AI meal suggestions based on what you bought. |
 
+## Latest experiment
+
+**[Stormkeep: The Last Beacon](https://stormkeep.online)** · Idle tower defence<br>
+Your tower fires automatically. You choose upgrades, time your spells and build a settlement that keeps producing resources while you're away. I wrote the game logic in Rattle and compiled it to WebAssembly to run in the browser.
+
 ## Open source & developer tools
 
 **[Glance for Ubuntu](https://github.com/danailvidev/glance-ubuntu)** · Rust, OpenCV, GNOME<br>
